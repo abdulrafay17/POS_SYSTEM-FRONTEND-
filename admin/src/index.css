@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'outfit';
+  src: url('../assets/fonts/outfit.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+    font-family: 'outfit';
+}
