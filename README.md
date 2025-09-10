@@ -1,10 +1,10 @@
 POS System Frontend Customer Cashier
 
 Visit for demo:
-Admin: <a href='https://pos-system-admin-panel.vercel.app/login'>Admin Panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong><br />
-Chef: <a href='https://pos-system-chef-panel.vercel.app/login'>Chef Panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong>
+Admin: <a href='https://pos-system-admin-panel.vercel.app'>Admin Panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong><br />
+Chef: <a href='https://pos-system-chef-panel.vercel.app'>Chef Panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong>
 <br />
-Cashier/customer: <a href='https://pos-system-cashier-customer.vercel.app/login'>Cashier/Customer panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong>
+Cashier/customer: <a href='https://pos-system-cashier-customer.vercel.app'>Cashier/Customer panel</a> <strong>(Remember to register first, otherwise you wont be able to see cause of JWT authentication)</strong>
 
 <strong>🚨 If someone wanted to solve bug by contributing to this project just clone the repo fork it then send pull req.</strong>
 
